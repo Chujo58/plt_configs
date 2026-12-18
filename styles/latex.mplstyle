@@ -1,0 +1,48 @@
+# latex | screen and slides
+figure.figsize: 7, 4.4
+figure.constrained_layout.use: True
+figure.facecolor: black
+figure.edgecolor: black
+axes.facecolor: black
+savefig.facecolor: auto
+savefig.edgecolor: auto
+savefig.transparent: False
+savefig.dpi: 300
+pdf.fonttype: 42
+ps.fonttype: 42
+
+font.family: serif
+font.serif: cmr10
+font.size: 13
+mathtext.fontset: cm
+text.color: white
+axes.labelcolor: white
+axes.titlecolor: white
+axes.labelsize: 16
+axes.titlesize: 18
+xtick.labelsize: 14
+ytick.labelsize: 14
+legend.fontsize: 14
+legend.frameon: False
+axes.formatter.use_mathtext: True
+axes.unicode_minus: False
+
+lines.linewidth: 2.4
+lines.markersize: 6
+axes.grid: False
+grid.color: white
+grid.alpha: 0.15
+axes.edgecolor: white
+axes.linewidth: 1.1
+xtick.color: white
+ytick.color: white
+xtick.labelcolor: white
+ytick.labelcolor: white
+xtick.top: False
+ytick.right: False
+xtick.direction: out
+ytick.direction: out
+xtick.minor.visible: False
+ytick.minor.visible: False
+xtick.major.width: 1.1
+ytick.major.width: 1.1
