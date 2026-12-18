@@ -49,7 +49,9 @@ def test_render(name, caplog):
     ink = "white" if dark else "black"
     background = "none" if clear else "black" if dark else "white"
 
-    with plt.style.context(settings, after_reset=True):
+    # Each style should restore the full frame even after a style that hides it.
+    hidden = {f"axes.spines.{side}": False for side in ("left", "bottom", "top", "right")}
+    with plt.style.context([hidden, settings], after_reset=True):
         fig, ax = plt.subplots()
         ax.set(xlabel="Time", ylabel="Flux")
         lines = [ax.plot([0, 1], [i, i])[0] for i in range(8)]
@@ -61,7 +63,9 @@ def test_render(name, caplog):
         ]
         assert colors[0] == colors[7]
         assert fig.get_facecolor() == ax.get_facecolor() == mpl.colors.to_rgba(background)
-        assert ax.spines["left"].get_edgecolor() == mpl.colors.to_rgba(ink)
+        for spine in ax.spines.values():
+            assert spine.get_visible()
+            assert spine.get_edgecolor() == mpl.colors.to_rgba(ink)
         assert ax.xaxis.label.get_color() == ax.yaxis.label.get_color() == ink
         assert ax.get_xticklines()[0].get_color() == ax.get_yticklabels()[0].get_color() == ink
         assert mpl.rcParams["text.color"] == ink

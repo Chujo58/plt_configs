@@ -30,8 +30,10 @@ grid.color: white
 grid.alpha: 0.15
 axes.edgecolor: white
 axes.linewidth: 1.1
-axes.spines.top: False
-axes.spines.right: False
+axes.spines.top: True
+axes.spines.right: True
+axes.spines.bottom: True
+axes.spines.left: True
 xtick.color: white
 ytick.color: white
 xtick.labelcolor: white

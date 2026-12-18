@@ -32,6 +32,8 @@ axes.edgecolor: black
 axes.linewidth: 0.7
 axes.spines.top: True
 axes.spines.right: True
+axes.spines.bottom: True
+axes.spines.left: True
 xtick.color: black
 ytick.color: black
 xtick.labelcolor: black
