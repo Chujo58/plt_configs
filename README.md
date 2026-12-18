@@ -28,8 +28,9 @@ selecting a style. To try one without installing, use
 ## Same wave, six styles
 
 The color cycle starts with cyan and firebrick, followed by purple, green,
-pink, teal, and golden yellow. The light styles use deeper shades for contrast
-on white. The swatches and style names appear only in these examples.
+pink, cream, and golden yellow. The light styles use deeper shades for contrast
+on white, including cocoa in place of cream. The swatches and style names
+appear only in these examples.
 
 |                               `3blue1brown`                               |                                 `white`                                  |
 | :-----------------------------------------------------------------------: | :----------------------------------------------------------------------: |

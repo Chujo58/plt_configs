@@ -11,7 +11,7 @@ COLORS = [
     (277, 74, 38, 63),  # purple
     (119, 78, 50, 79),  # green
     (345, 85, 49, 75),  # pink
-    (173, 96, 37, 64),  # teal
+    (40, 35, 28, 94),   # cocoa on white, cream on black
     (63, 98, 54, 85),   # golden yellow
 ]
 

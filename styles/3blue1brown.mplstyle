@@ -22,7 +22,7 @@ axes.titlesize: 16
 legend.fontsize: 11
 legend.frameon: False
 
-axes.prop_cycle: cycler('color', ['54cefe', 'f46655', 'a788e5', '86d85b', 'f69fc3', '1eae9a', 'fece4a'])
+axes.prop_cycle: cycler('color', ['54cefe', 'f46655', 'a788e5', '86d85b', 'f69fc3', 'f4ece8', 'fece4a'])
 lines.linewidth: 2.4
 lines.markersize: 6
 axes.grid: False
