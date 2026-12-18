@@ -1,0 +1,46 @@
+# white | screen and slides
+figure.figsize: 7, 4.4
+figure.constrained_layout.use: True
+figure.facecolor: white
+figure.edgecolor: white
+axes.facecolor: white
+savefig.facecolor: auto
+savefig.edgecolor: auto
+savefig.transparent: False
+savefig.dpi: 300
+pdf.fonttype: 42
+ps.fonttype: 42
+
+font.family: sans-serif
+font.size: 13
+mathtext.fontset: dejavusans
+text.color: black
+axes.labelcolor: black
+axes.titlecolor: black
+axes.labelsize: 14
+axes.titlesize: 16
+legend.fontsize: 11
+legend.frameon: False
+
+axes.prop_cycle: cycler('color', ['0e81a4', 'a73320', '703abb', '508435', 'd32f87', '0c6256', '9e7d0c'])
+lines.linewidth: 2.4
+lines.markersize: 6
+axes.grid: False
+grid.color: black
+grid.alpha: 0.15
+axes.edgecolor: black
+axes.linewidth: 1.1
+axes.spines.top: False
+axes.spines.right: False
+xtick.color: black
+ytick.color: black
+xtick.labelcolor: black
+ytick.labelcolor: black
+xtick.top: False
+ytick.right: False
+xtick.direction: out
+ytick.direction: out
+xtick.minor.visible: False
+ytick.minor.visible: False
+xtick.major.width: 1.1
+ytick.major.width: 1.1
