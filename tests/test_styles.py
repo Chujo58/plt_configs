@@ -54,7 +54,11 @@ def test_render(name, caplog):
         ax.set(xlabel="Time", ylabel="Flux")
         lines = [ax.plot([0, 1], [i, i])[0] for i in range(8)]
         colors = [line.get_color() for line in lines]
-        assert len(set(colors)) == 7
+        assert colors[:7] == [
+            "#58c4dd", "#fc6255", "#b189c6", "#83c167", "#ecabc1",
+            "#ffffff" if dark else "#444444",
+            "#f4d345",
+        ]
         assert colors[0] == colors[7]
         assert fig.get_facecolor() == ax.get_facecolor() == mpl.colors.to_rgba(background)
         assert ax.spines["left"].get_edgecolor() == mpl.colors.to_rgba(ink)

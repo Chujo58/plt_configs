@@ -2,27 +2,19 @@
 
 from pathlib import Path
 
-import seaborn as sns
-
-# HUSL hue, saturation, lightness on white, lightness on black.
-COLORS = [
-    (228, 98, 50, 78),  # cyan
-    (16, 85, 39, 61),   # firebrick
-    (277, 74, 38, 63),  # purple
-    (119, 78, 50, 79),  # green
-    (345, 85, 49, 75),  # pink
-    (40, 35, 28, 94),   # cocoa on white, cream on black
-    (63, 98, 54, 85),   # golden yellow
-]
-
 
 def cycle(dark):
-    colors = []
-    for hue, saturation, on_white, on_black in COLORS:
-        lightness = on_black if dark else on_white
-        color = sns.husl_palette(1, h=hue / 359, s=saturation / 99, l=lightness / 99)
-        # A hash starts a comment in a Matplotlib style sheet.
-        colors.append(color.as_hex()[0].lstrip("#"))
+    # https://github.com/3b1b/manim/blob/master/manimlib/default_config.yml
+    # Omit the leading hash because it starts a comment in a style sheet.
+    colors = [
+        "58c4dd",  # BLUE_C
+        "fc6255",  # RED_C
+        "b189c6",  # PURPLE_B
+        "83c167",  # GREEN_C
+        "ecabc1",  # MAROON_A
+        "ffffff" if dark else "444444",  # WHITE or GREY_D
+        "f4d345",  # YELLOW_D
+    ]
     return f"axes.prop_cycle: cycler('color', {colors})"
 
 
